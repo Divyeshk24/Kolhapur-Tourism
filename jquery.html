@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function()
+    {
+        $("#image2").hide();
+        $("#textshow").hide();
+    $("#carprev").click(function()
+    {
+        $("#image2").hide();
+       $("#heading").text("Apollo-IE-Prototype");
+       $("#image1").show();
+    });
+
+        $("#carnext").click(function()
+    {
+        $("#image1").hide();
+       $("#heading").text("Porsche-911-GT3-R");
+       $("#image2").show();
+    });
+
+       $("#chngclr").click(function()
+    {
+       $("body").css("background-color", "cyan");
+    });
+    
+    $("#btnhide").click(function()
+    {
+       $("#image").hide();
+    });
+
+
+    $("#btnshow").click(function()
+    {
+       $("#image").show();
+    });
+
+    $("#texthide").click(function()
+    {
+        $("#heading").hide();
+        $("#carprev").hide();
+        $("#carnext").hide();
+        $("#image1").hide();
+        $("#image2").hide();
+        $("#chngtxt").hide();
+        $("#chngclr").hide();
+        $("#texthide").hide();
+        $("#textshow").show();
+        alert("You hid Everything");    
+    });
+
+    $("#textshow").click(function()
+    {
+        $("#heading").show();
+        $("#btnshow").show();
+        $("#btnhide").show();
+        $("#carprev").show();
+        $("#carnext").show();
+        $("#texthide").show();
+        $("#image1").show();
+        $("#chngclr").show();
+        $("#textshow").hide();
+        $("#textshow").click(function()
+    {
+        $("#image2").hide();
+       $("#heading").text("Apollo-IE-Prototype");
+       $("#image1").show();
+    });
+        alert("You revealed Everything"); 
+    });
+
+            $("#image1").mouseover(function()
+        {
+            $(this).css("transform","scale(1.08)");
+        })
+
+        $("#image1").mouseleave(function()
+        {
+            $(this).css("transform","scale(1)");
+        })
+
+        $("#image2").mouseover(function()
+        {
+            $(this).css("transform","scale(1.08)");
+        })
+
+        $("#image2").mouseleave(function()
+        {
+            $(this).css("transform","scale(1)");
+        })
+
+    });
+
+    </script>
+    <style>
+        button
+        {
+               color: rgb(14, 15, 15); 
+               background-color: rgb(227, 222, 231);
+               align-items: center;
+               
+        }
+    </style>
+
+
+</head>
+<body>
+
+
+    <h1 id="heading">Apollo-IE-Prototype</h1>
+    <img src="./2019-Apollo-IE-Prototype-004-1080.jpg" alt="" id="image1" width="600px">
+    <img src="./2023-Porsche-911-GT3-R-001-1080.jpg" alt="" id="image2" width="600px">
+
+    <p></p>
+    <button id="carprev">Prev Car</button>
+
+    <button id="carnext">Next Car</button>
+
+    <button id="chngclr">Change Background Color</button>
+
+    <button id="texthide">Hide Everything</button>
+
+    <button id="textshow">Show Everything again</button>
+
+
+
+</body>
+</html>
